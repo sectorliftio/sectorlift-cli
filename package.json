@@ -1,0 +1,54 @@
+{
+  "name": "sectorlift",
+  "version": "0.1.0",
+  "description": "Official read-only command-line interface for SectorLift's public services, AI agents, blog, and contact information.",
+  "type": "module",
+  "bin": {
+    "sectorlift": "bin/sectorlift.js"
+  },
+  "exports": {
+    ".": "./src/cli.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./src/cli.js",
+  "scripts": {
+    "test": "node --test test/cli.test.js",
+    "test:live": "node scripts/smoke.mjs"
+  },
+  "homepage": "https://sectorlift.io/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sectorliftio/sectorlift-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sectorliftio/sectorlift-cli/issues"
+  },
+  "author": {
+    "name": "SectorLift",
+    "url": "https://sectorlift.io"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "cli",
+    "sectorlift",
+    "command-line",
+    "operations",
+    "sales-coaching",
+    "read-only"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "scripts/smoke.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
